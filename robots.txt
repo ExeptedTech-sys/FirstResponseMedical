@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://firstresponsemedical.com.mx/sitemap.xml
+Sitemap: https://www.firstresponsemedical.com.mx/sitemap.xml
